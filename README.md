@@ -1,2 +1,3 @@
-# ibm_react_
-React projects and assignments for the IBM Front-End Development with React course."
+# IBM-Developing-Front-End-Apps-With-React
+Final project of the course.
+<a href="https://www.coursera.org/account/accomplishments/certificate/L288ZU9JPNWK"><strong>Show credential </strong></a>
